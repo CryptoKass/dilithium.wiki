@@ -20,7 +20,7 @@ Then you must **Add** the three required Command **interface methods**:
 
 ***
 
-These the content of these methods should be pretty self explanatory, but here is an example of a hello world command:
+Tthe content of those methods should be pretty self explanatory, but here is an example of a hello world command:
 ```
 @Override
 public void run(String[] args){
@@ -45,11 +45,11 @@ public void run(String[] args){
 
 As you can see the default method for printing is Commander.CommanderPrint(str_msg), though you can use a logger or System.out.println. 
 
-Once your command has been created you need to add it to the command list
+Once your command has been created you need to add it to the command list...
 
 ***
 
-### Adding your Command to the Command list...
+### Adding your Command to the Command list
 Open the Commander class (*org.dilithium.cli.Commander*) and locate the follow method:
 ```public void setup(){```
 
