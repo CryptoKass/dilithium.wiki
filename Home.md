@@ -3,7 +3,7 @@
 ![DilithiumGem](https://i.imgur.com/2ubvWak.png)
 
 Dilithium is a 'Blockchain Developers Club' project.
-Our aim for this blockchain is to create a module based, well documented, community driven blockchain that can be easily forked for private networks. 
+Our aim for this blockchain is to create a module based, well documented, community driven blockchain that can be easily forked for private networks. To Find out more about what we are aiming to achieve please read our [vision page](https://github.com/CryptoKass/dilithium/wiki/Vision).
 
 This project is a work-in-progress, hence currently there is no stable release available.
 
