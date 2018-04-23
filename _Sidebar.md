@@ -1,5 +1,6 @@
 <img src="https://i.imgur.com/x2if7vJ.png" data-canonical-src="https://i.imgur.com/x2if7vJ.png" width="25" height="25" /> **Dilithium Info:**
  * [Home](https://github.com/CryptoKass/dilithium/wiki)
+ * [Vision](https://github.com/CryptoKass/dilithium/wiki/Vision)
 
 ***
 
