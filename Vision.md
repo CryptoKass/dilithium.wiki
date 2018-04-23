@@ -1,12 +1,11 @@
 # Dilithium Vision
 
-> As Dilithium is a community and user driven project the vision will change over time.
+![DilithiumGem](https://i.imgur.com/2ubvWak.png)
 
 > This Page is a work in progress
 
-However here are some core Ideas and Aims by @CryptoKass:
-
-![Dilithium Dentralized](https://i.imgur.com/HyJptlF.png)
+As Dilithium is a community and user driven project the vision will change over time.
+However, here are some core Ideas and Aims by @CryptoKass:
 
 ### Blockchain:
 * The blockchain should be dynamic and be able to respond to changes in cryptographic standards, and blockchain consensus protocols. Flexibility should not sacrifice network security. (Via Axiom model)
@@ -41,4 +40,6 @@ However here are some core Ideas and Aims by @CryptoKass:
 One of our main aims to be community driven so consider creating your own branch and contributing to the project 😄 
 You can join in and follow progress on our Discord group [Blockchain Developers Club](https://discord.gg/ZsyQqyk)
 Or view our [Trello board.](https://trello.com/b/mkH5UWgV/dilithium-project)
+
+![Dilithium Dentralized](https://i.imgur.com/HyJptlF.png)
 
