@@ -37,7 +37,7 @@ However, here are some core Ideas and Aims by @CryptoKass:
 
 ***
 
-One of our main aims to be community driven so consider creating your own branch and contributing to the project 😄 
+One of our main aims to be community driven so we welcome you creating your own branch and contributing to the project 😄 
 
 You can join in and follow progress on our Discord group [Blockchain Developers Club](https://discord.gg/ZsyQqyk)
 or view our [Trello board.](https://trello.com/b/mkH5UWgV/dilithium-project)
