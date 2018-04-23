@@ -7,7 +7,7 @@
 As Dilithium is a community and user driven project, the vision will change over time.
 However, here are some core Ideas and Aims by @CryptoKass:
 
-### Sorry this is not an ICO, and never will be. Our aim with this blockchain project is too develop good technology (which others can learn from.)
+### Sorry this is not an ICO, and never will be. Our aim with this blockchain project is to develop good technology (which others can learn from.)
 
 ### Blockchain:
 * The blockchain should be dynamic and be able to respond to changes in cryptographic standards, and blockchain consensus protocols. Flexibility should not sacrifice network security. (Via Axiom model)
