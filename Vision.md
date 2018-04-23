@@ -4,7 +4,7 @@
 
 > This Page is a work in progress
 
-As Dilithium is a community and user driven project the vision will change over time.
+As Dilithium is a community and user driven project, the vision will change over time.
 However, here are some core Ideas and Aims by @CryptoKass:
 
 ### Sorry this is not an ICO, and never will be. Our aim with this blockchain project is too develop good technology (which others can learn from.)
@@ -27,7 +27,7 @@ However, here are some core Ideas and Aims by @CryptoKass:
   * The private network should be **easy** to setup and manage. (via axioms)
   * A Private network should allow heavy **customization** and **flexibility** that rivals HyperLedger Fabric.
 
-* The Core software should contain methods for every task a cryptocurrency user would need.
+* The Core software should contain methods for every task a crypto-currency user would need.
   * This includes multiple wallet management.
     * Generate transactions and interface with the network in all need ways.
   * Compile and launch smart contracts.
