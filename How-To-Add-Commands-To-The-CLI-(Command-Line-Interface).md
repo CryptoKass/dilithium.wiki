@@ -58,6 +58,8 @@ Finally you just have to add your command to the `cmds` ArrayList by appending:
 
 Your now all finished ready to run your command.
 
+In the case that your command may throw an error type `debug-cli true` in the command line interface before you run our command; Debug mode will cause the program to potentially crash in the event of an error (and display reason for error), this is useful for debugging a newly added command.
+
 ***
 
 You can see examples of Cli Command Classes here: [NodeCommand class](https://github.com/CryptoKass/dilithium/blob/master/src/main/java/org/dilithium/cli/commands/NodeCommand.java) and [WalletCommand class](https://github.com/CryptoKass/dilithium/blob/master/src/main/java/org/dilithium/cli/commands/WalletCommand.java)
